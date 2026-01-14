@@ -15,13 +15,137 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Beispielprojekt.cpp">
+    <ClCompile Include="Billard.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Ball.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GameWindow.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Ball.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GameWindow.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Queue.png">
+      <Filter>Resource Files</Filter>
+    </Image>
     <Image Include="rakete.png">
       <Filter>Resource Files</Filter>
     </Image>
+    <Image Include="Test.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Tisch.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_1_gelb_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_2_blau_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_3_rot_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_4_lila_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_5_orange_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_6_tuerkis_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_7_weinrot_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_8_schwarz_voll.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_9_gelb_halb.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_10_blau_halb.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_11_rot_halb.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_12_lila_halb.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_13_orange_halb.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_14_tuerkis_halb.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_15_weinrot_halb.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="Kugel_0_weiss.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar4.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar5.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar6.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar7.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar8.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar9.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar10.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar11.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="avatar12.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="billiard_ball_clack.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="ball_in_pocket.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="crowd_cheering.mp3">
+      <Filter>Resource Files</Filter>
+    </Media>
   </ItemGroup>
 </Project>

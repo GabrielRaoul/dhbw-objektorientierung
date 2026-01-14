@@ -23,31 +23,32 @@
     <Keyword>Win32Proj</Keyword>
     <RootNamespace>Beispielprojekt</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Billard</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
@@ -168,10 +169,54 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Beispielprojekt.cpp" />
+    <ClCompile Include="Ball.cpp" />
+    <ClCompile Include="Billard.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="GameWindow.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Ball.hpp" />
+    <ClInclude Include="Game.hpp" />
+    <ClInclude Include="GameWindow.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="avatar1.png" />
+    <Image Include="avatar10.png" />
+    <Image Include="avatar11.png" />
+    <Image Include="avatar12.png" />
+    <Image Include="avatar2.png" />
+    <Image Include="avatar3.png" />
+    <Image Include="avatar4.png" />
+    <Image Include="avatar5.png" />
+    <Image Include="avatar6.png" />
+    <Image Include="avatar7.png" />
+    <Image Include="avatar8.png" />
+    <Image Include="avatar9.png" />
+    <Image Include="Kugel_0_weiss.png" />
+    <Image Include="Kugel_10_blau_halb.png" />
+    <Image Include="Kugel_11_rot_halb.png" />
+    <Image Include="Kugel_12_lila_halb.png" />
+    <Image Include="Kugel_13_orange_halb.png" />
+    <Image Include="Kugel_14_tuerkis_halb.png" />
+    <Image Include="Kugel_15_weinrot_halb.png" />
+    <Image Include="Kugel_1_gelb_voll.png" />
+    <Image Include="Kugel_2_blau_voll.png" />
+    <Image Include="Kugel_3_rot_voll.png" />
+    <Image Include="Kugel_4_lila_voll.png" />
+    <Image Include="Kugel_5_orange_voll.png" />
+    <Image Include="Kugel_6_tuerkis_voll.png" />
+    <Image Include="Kugel_7_weinrot_voll.png" />
+    <Image Include="Kugel_8_schwarz_voll.png" />
+    <Image Include="Kugel_9_gelb_halb.png" />
+    <Image Include="Queue.png" />
     <Image Include="rakete.png" />
+    <Image Include="Test.png" />
+    <Image Include="Tisch.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="ball_in_pocket.wav" />
+    <Media Include="billiard_ball_clack.wav" />
+    <Media Include="crowd_cheering.mp3" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
